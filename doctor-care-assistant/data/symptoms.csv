@@ -1,0 +1,1001 @@
+Symptom,Disease,Severity (1-5),Recommended Doctor,Urgency
+sore throat,Cold,1,ENT Specialist,Low
+cough,Cold,3,ENT Specialist,Medium
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+fever,Flu,4,General Physician,High
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+dizziness,Migraine,4,Neurologist,High
+headache,Migraine,2,Neurologist,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+headache,Migraine,1,Neurologist,Low
+sore throat,Cold,1,ENT Specialist,Low
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Flu,5,General Physician,High
+fever,COVID-19,2,Pulmonologist,Low
+cough,COVID-19,1,Pulmonologist,Low
+cough,Cold,4,ENT Specialist,High
+sore throat,Cold,4,ENT Specialist,High
+fatigue,Flu,5,General Physician,High
+body ache,Flu,5,General Physician,High
+headache,Migraine,1,Neurologist,Low
+fever,Flu,1,General Physician,Low
+nausea,Migraine,5,Neurologist,High
+runny nose,Cold,3,ENT Specialist,Medium
+body ache,Flu,3,General Physician,Medium
+cough,Cold,4,ENT Specialist,High
+runny nose,Cold,3,ENT Specialist,Medium
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+shortness of breath,COVID-19,5,Pulmonologist,High
+runny nose,Cold,2,ENT Specialist,Low
+sore throat,Cold,5,ENT Specialist,High
+vomiting,Food Poisoning,5,Gastroenterologist,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+vomiting,Food Poisoning,4,Gastroenterologist,High
+nausea,Food Poisoning,2,Gastroenterologist,Low
+nausea,Migraine,1,Neurologist,Low
+sore throat,Cold,4,ENT Specialist,High
+fever,COVID-19,2,Pulmonologist,Low
+cough,Flu,2,General Physician,Low
+cough,Cold,4,ENT Specialist,High
+nausea,Migraine,5,Neurologist,High
+fever,COVID-19,5,Pulmonologist,High
+shortness of breath,COVID-19,1,Pulmonologist,Low
+cough,Cold,2,ENT Specialist,Low
+dizziness,Migraine,4,Neurologist,High
+body ache,Flu,3,General Physician,Medium
+fever,Flu,3,General Physician,Medium
+nausea,Migraine,5,Neurologist,High
+fever,COVID-19,1,Pulmonologist,Low
+nausea,Food Poisoning,5,Gastroenterologist,High
+fever,Flu,3,General Physician,Medium
+body ache,Flu,1,General Physician,Low
+cough,Cold,1,ENT Specialist,Low
+shortness of breath,COVID-19,4,Pulmonologist,High
+fatigue,Food Poisoning,5,Gastroenterologist,High
+vomiting,Food Poisoning,5,Gastroenterologist,High
+cough,COVID-19,5,Pulmonologist,High
+cough,COVID-19,5,Pulmonologist,High
+cough,COVID-19,4,Pulmonologist,High
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+fatigue,Flu,5,General Physician,High
+headache,Migraine,1,Neurologist,Low
+shortness of breath,COVID-19,1,Pulmonologist,Low
+fatigue,Food Poisoning,5,Gastroenterologist,High
+cough,COVID-19,2,Pulmonologist,Low
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+cough,Cold,4,ENT Specialist,High
+shortness of breath,COVID-19,5,Pulmonologist,High
+fever,COVID-19,5,Pulmonologist,High
+fatigue,Food Poisoning,5,Gastroenterologist,High
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+sore throat,Cold,4,ENT Specialist,High
+headache,Migraine,3,Neurologist,Medium
+cough,COVID-19,3,Pulmonologist,Medium
+fever,COVID-19,1,Pulmonologist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+fever,Flu,1,General Physician,Low
+body ache,Flu,2,General Physician,Low
+nausea,Food Poisoning,4,Gastroenterologist,High
+runny nose,Cold,4,ENT Specialist,High
+nausea,Food Poisoning,5,Gastroenterologist,High
+vomiting,Food Poisoning,4,Gastroenterologist,High
+dizziness,Migraine,5,Neurologist,High
+fever,COVID-19,5,Pulmonologist,High
+cough,Cold,1,ENT Specialist,Low
+vomiting,Food Poisoning,4,Gastroenterologist,High
+fever,COVID-19,4,Pulmonologist,High
+fatigue,Flu,3,General Physician,Medium
+body ache,Flu,1,General Physician,Low
+cough,Flu,2,General Physician,Low
+dizziness,Migraine,1,Neurologist,Low
+body ache,Flu,5,General Physician,High
+headache,Migraine,1,Neurologist,Low
+fever,Flu,1,General Physician,Low
+cough,COVID-19,3,Pulmonologist,Medium
+nausea,Migraine,2,Neurologist,Low
+cough,COVID-19,3,Pulmonologist,Medium
+fatigue,Food Poisoning,4,Gastroenterologist,High
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+shortness of breath,COVID-19,5,Pulmonologist,High
+fever,Flu,5,General Physician,High
+sore throat,Cold,5,ENT Specialist,High
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+sore throat,Cold,4,ENT Specialist,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+body ache,Flu,2,General Physician,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+body ache,Flu,5,General Physician,High
+fever,Flu,5,General Physician,High
+runny nose,Cold,3,ENT Specialist,Medium
+fatigue,Flu,3,General Physician,Medium
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+shortness of breath,COVID-19,4,Pulmonologist,High
+cough,Flu,3,General Physician,Medium
+fever,COVID-19,1,Pulmonologist,Low
+fever,Flu,2,General Physician,Low
+headache,Migraine,3,Neurologist,Medium
+cough,Cold,5,ENT Specialist,High
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+headache,Migraine,3,Neurologist,Medium
+fatigue,Flu,2,General Physician,Low
+dizziness,Migraine,2,Neurologist,Low
+cough,Cold,5,ENT Specialist,High
+sore throat,Cold,5,ENT Specialist,High
+nausea,Migraine,1,Neurologist,Low
+runny nose,Cold,4,ENT Specialist,High
+headache,Migraine,5,Neurologist,High
+shortness of breath,COVID-19,4,Pulmonologist,High
+nausea,Migraine,2,Neurologist,Low
+cough,COVID-19,3,Pulmonologist,Medium
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+cough,Flu,2,General Physician,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+cough,Flu,1,General Physician,Low
+fatigue,Flu,3,General Physician,Medium
+shortness of breath,COVID-19,2,Pulmonologist,Low
+runny nose,Cold,2,ENT Specialist,Low
+fever,Flu,4,General Physician,High
+shortness of breath,COVID-19,4,Pulmonologist,High
+body ache,Flu,1,General Physician,Low
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+sore throat,Cold,5,ENT Specialist,High
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+shortness of breath,COVID-19,1,Pulmonologist,Low
+headache,Migraine,2,Neurologist,Low
+cough,Cold,3,ENT Specialist,Medium
+cough,Cold,2,ENT Specialist,Low
+body ache,Flu,3,General Physician,Medium
+runny nose,Cold,4,ENT Specialist,High
+sore throat,Cold,5,ENT Specialist,High
+cough,Cold,5,ENT Specialist,High
+runny nose,Cold,4,ENT Specialist,High
+nausea,Migraine,2,Neurologist,Low
+headache,Migraine,5,Neurologist,High
+fatigue,Flu,2,General Physician,Low
+vomiting,Food Poisoning,5,Gastroenterologist,High
+cough,Cold,1,ENT Specialist,Low
+fever,COVID-19,1,Pulmonologist,Low
+vomiting,Food Poisoning,4,Gastroenterologist,High
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+fever,COVID-19,3,Pulmonologist,Medium
+cough,COVID-19,2,Pulmonologist,Low
+cough,COVID-19,2,Pulmonologist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fever,COVID-19,3,Pulmonologist,Medium
+nausea,Food Poisoning,2,Gastroenterologist,Low
+cough,COVID-19,3,Pulmonologist,Medium
+runny nose,Cold,3,ENT Specialist,Medium
+cough,Cold,4,ENT Specialist,High
+sore throat,Cold,1,ENT Specialist,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+cough,Flu,5,General Physician,High
+headache,Migraine,3,Neurologist,Medium
+nausea,Migraine,4,Neurologist,High
+sore throat,Cold,3,ENT Specialist,Medium
+sore throat,Cold,2,ENT Specialist,Low
+nausea,Food Poisoning,2,Gastroenterologist,Low
+runny nose,Cold,5,ENT Specialist,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+fever,COVID-19,2,Pulmonologist,Low
+fever,Flu,3,General Physician,Medium
+fatigue,Food Poisoning,4,Gastroenterologist,High
+body ache,Flu,3,General Physician,Medium
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+dizziness,Migraine,3,Neurologist,Medium
+fever,Flu,1,General Physician,Low
+cough,COVID-19,1,Pulmonologist,Low
+fever,COVID-19,2,Pulmonologist,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+sore throat,Cold,1,ENT Specialist,Low
+nausea,Food Poisoning,5,Gastroenterologist,High
+nausea,Migraine,2,Neurologist,Low
+nausea,Migraine,5,Neurologist,High
+fever,Flu,5,General Physician,High
+cough,Cold,5,ENT Specialist,High
+cough,Cold,2,ENT Specialist,Low
+sore throat,Cold,5,ENT Specialist,High
+shortness of breath,COVID-19,4,Pulmonologist,High
+shortness of breath,COVID-19,1,Pulmonologist,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+fever,COVID-19,5,Pulmonologist,High
+fever,COVID-19,3,Pulmonologist,Medium
+body ache,Flu,1,General Physician,Low
+fever,COVID-19,2,Pulmonologist,Low
+fatigue,Flu,2,General Physician,Low
+body ache,Flu,3,General Physician,Medium
+dizziness,Migraine,5,Neurologist,High
+fever,Flu,2,General Physician,Low
+runny nose,Cold,4,ENT Specialist,High
+sore throat,Cold,3,ENT Specialist,Medium
+nausea,Migraine,2,Neurologist,Low
+cough,COVID-19,5,Pulmonologist,High
+sore throat,Cold,4,ENT Specialist,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+cough,Cold,2,ENT Specialist,Low
+fever,COVID-19,4,Pulmonologist,High
+sore throat,Cold,2,ENT Specialist,Low
+sore throat,Cold,5,ENT Specialist,High
+cough,Flu,2,General Physician,Low
+nausea,Food Poisoning,2,Gastroenterologist,Low
+fever,Flu,2,General Physician,Low
+fever,Flu,5,General Physician,High
+shortness of breath,COVID-19,4,Pulmonologist,High
+shortness of breath,COVID-19,4,Pulmonologist,High
+fever,Flu,2,General Physician,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+fatigue,Food Poisoning,5,Gastroenterologist,High
+headache,Migraine,3,Neurologist,Medium
+runny nose,Cold,5,ENT Specialist,High
+cough,COVID-19,4,Pulmonologist,High
+fever,COVID-19,5,Pulmonologist,High
+nausea,Food Poisoning,5,Gastroenterologist,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+dizziness,Migraine,5,Neurologist,High
+fatigue,Flu,4,General Physician,High
+sore throat,Cold,5,ENT Specialist,High
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+headache,Migraine,1,Neurologist,Low
+sore throat,Cold,3,ENT Specialist,Medium
+runny nose,Cold,3,ENT Specialist,Medium
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+dizziness,Migraine,1,Neurologist,Low
+dizziness,Migraine,5,Neurologist,High
+dizziness,Migraine,4,Neurologist,High
+cough,Cold,3,ENT Specialist,Medium
+body ache,Flu,2,General Physician,Low
+nausea,Migraine,2,Neurologist,Low
+cough,COVID-19,4,Pulmonologist,High
+vomiting,Food Poisoning,5,Gastroenterologist,High
+runny nose,Cold,4,ENT Specialist,High
+sore throat,Cold,4,ENT Specialist,High
+cough,COVID-19,5,Pulmonologist,High
+runny nose,Cold,1,ENT Specialist,Low
+runny nose,Cold,2,ENT Specialist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+fatigue,Food Poisoning,5,Gastroenterologist,High
+fatigue,Flu,1,General Physician,Low
+nausea,Migraine,2,Neurologist,Low
+dizziness,Migraine,3,Neurologist,Medium
+body ache,Flu,5,General Physician,High
+fever,COVID-19,5,Pulmonologist,High
+cough,Flu,1,General Physician,Low
+fever,COVID-19,5,Pulmonologist,High
+cough,Flu,4,General Physician,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+fatigue,Food Poisoning,4,Gastroenterologist,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Flu,5,General Physician,High
+fatigue,Flu,1,General Physician,Low
+vomiting,Food Poisoning,4,Gastroenterologist,High
+body ache,Flu,3,General Physician,Medium
+nausea,Migraine,2,Neurologist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+sore throat,Cold,3,ENT Specialist,Medium
+cough,Cold,3,ENT Specialist,Medium
+nausea,Food Poisoning,2,Gastroenterologist,Low
+cough,Cold,4,ENT Specialist,High
+fever,COVID-19,5,Pulmonologist,High
+body ache,Flu,3,General Physician,Medium
+shortness of breath,COVID-19,4,Pulmonologist,High
+sore throat,Cold,1,ENT Specialist,Low
+fatigue,Food Poisoning,4,Gastroenterologist,High
+sore throat,Cold,4,ENT Specialist,High
+cough,COVID-19,3,Pulmonologist,Medium
+shortness of breath,COVID-19,2,Pulmonologist,Low
+cough,Cold,4,ENT Specialist,High
+headache,Migraine,4,Neurologist,High
+shortness of breath,COVID-19,1,Pulmonologist,Low
+fever,COVID-19,4,Pulmonologist,High
+fatigue,Flu,2,General Physician,Low
+cough,Cold,1,ENT Specialist,Low
+headache,Migraine,4,Neurologist,High
+cough,COVID-19,3,Pulmonologist,Medium
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+fever,COVID-19,5,Pulmonologist,High
+headache,Migraine,2,Neurologist,Low
+cough,Cold,1,ENT Specialist,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Flu,2,General Physician,Low
+cough,COVID-19,1,Pulmonologist,Low
+cough,Cold,2,ENT Specialist,Low
+dizziness,Migraine,1,Neurologist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+shortness of breath,COVID-19,2,Pulmonologist,Low
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+fever,Flu,3,General Physician,Medium
+shortness of breath,COVID-19,2,Pulmonologist,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+fatigue,Food Poisoning,5,Gastroenterologist,High
+cough,Cold,4,ENT Specialist,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+body ache,Flu,5,General Physician,High
+shortness of breath,COVID-19,5,Pulmonologist,High
+headache,Migraine,3,Neurologist,Medium
+cough,Cold,5,ENT Specialist,High
+nausea,Migraine,3,Neurologist,Medium
+body ache,Flu,2,General Physician,Low
+fever,COVID-19,1,Pulmonologist,Low
+shortness of breath,COVID-19,5,Pulmonologist,High
+fever,Flu,4,General Physician,High
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+shortness of breath,COVID-19,1,Pulmonologist,Low
+runny nose,Cold,5,ENT Specialist,High
+runny nose,Cold,1,ENT Specialist,Low
+fever,COVID-19,2,Pulmonologist,Low
+shortness of breath,COVID-19,1,Pulmonologist,Low
+nausea,Migraine,4,Neurologist,High
+headache,Migraine,3,Neurologist,Medium
+fatigue,Flu,5,General Physician,High
+cough,COVID-19,2,Pulmonologist,Low
+nausea,Migraine,2,Neurologist,Low
+nausea,Food Poisoning,4,Gastroenterologist,High
+runny nose,Cold,4,ENT Specialist,High
+nausea,Food Poisoning,5,Gastroenterologist,High
+cough,COVID-19,5,Pulmonologist,High
+runny nose,Cold,3,ENT Specialist,Medium
+shortness of breath,COVID-19,5,Pulmonologist,High
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+shortness of breath,COVID-19,4,Pulmonologist,High
+fatigue,Flu,3,General Physician,Medium
+cough,COVID-19,1,Pulmonologist,Low
+fatigue,Food Poisoning,4,Gastroenterologist,High
+cough,Flu,2,General Physician,Low
+sore throat,Cold,4,ENT Specialist,High
+cough,COVID-19,2,Pulmonologist,Low
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+fever,COVID-19,1,Pulmonologist,Low
+cough,COVID-19,1,Pulmonologist,Low
+cough,Cold,4,ENT Specialist,High
+sore throat,Cold,3,ENT Specialist,Medium
+cough,Flu,1,General Physician,Low
+dizziness,Migraine,2,Neurologist,Low
+fever,Flu,4,General Physician,High
+cough,COVID-19,3,Pulmonologist,Medium
+body ache,Flu,1,General Physician,Low
+fever,COVID-19,5,Pulmonologist,High
+sore throat,Cold,2,ENT Specialist,Low
+cough,COVID-19,1,Pulmonologist,Low
+dizziness,Migraine,5,Neurologist,High
+cough,Flu,4,General Physician,High
+cough,Flu,4,General Physician,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+headache,Migraine,3,Neurologist,Medium
+runny nose,Cold,4,ENT Specialist,High
+cough,COVID-19,4,Pulmonologist,High
+vomiting,Food Poisoning,4,Gastroenterologist,High
+cough,Cold,3,ENT Specialist,Medium
+shortness of breath,COVID-19,2,Pulmonologist,Low
+sore throat,Cold,3,ENT Specialist,Medium
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+nausea,Migraine,1,Neurologist,Low
+dizziness,Migraine,5,Neurologist,High
+dizziness,Migraine,4,Neurologist,High
+fever,COVID-19,1,Pulmonologist,Low
+runny nose,Cold,2,ENT Specialist,Low
+cough,Flu,4,General Physician,High
+body ache,Flu,3,General Physician,Medium
+nausea,Food Poisoning,4,Gastroenterologist,High
+fatigue,Flu,3,General Physician,Medium
+nausea,Migraine,5,Neurologist,High
+shortness of breath,COVID-19,2,Pulmonologist,Low
+cough,COVID-19,5,Pulmonologist,High
+runny nose,Cold,2,ENT Specialist,Low
+runny nose,Cold,4,ENT Specialist,High
+dizziness,Migraine,5,Neurologist,High
+fatigue,Flu,1,General Physician,Low
+fatigue,Flu,5,General Physician,High
+fever,COVID-19,5,Pulmonologist,High
+nausea,Food Poisoning,2,Gastroenterologist,Low
+nausea,Food Poisoning,2,Gastroenterologist,Low
+nausea,Migraine,3,Neurologist,Medium
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+shortness of breath,COVID-19,1,Pulmonologist,Low
+fatigue,Flu,1,General Physician,Low
+cough,COVID-19,4,Pulmonologist,High
+fever,COVID-19,5,Pulmonologist,High
+fever,COVID-19,1,Pulmonologist,Low
+shortness of breath,COVID-19,1,Pulmonologist,Low
+fever,Flu,2,General Physician,Low
+runny nose,Cold,1,ENT Specialist,Low
+fever,COVID-19,2,Pulmonologist,Low
+cough,COVID-19,4,Pulmonologist,High
+nausea,Migraine,5,Neurologist,High
+cough,COVID-19,5,Pulmonologist,High
+cough,Cold,1,ENT Specialist,Low
+cough,COVID-19,5,Pulmonologist,High
+fever,Flu,2,General Physician,Low
+nausea,Migraine,3,Neurologist,Medium
+dizziness,Migraine,3,Neurologist,Medium
+shortness of breath,COVID-19,4,Pulmonologist,High
+headache,Migraine,4,Neurologist,High
+nausea,Migraine,4,Neurologist,High
+fever,COVID-19,4,Pulmonologist,High
+nausea,Migraine,5,Neurologist,High
+headache,Migraine,2,Neurologist,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+fever,Flu,2,General Physician,Low
+sore throat,Cold,2,ENT Specialist,Low
+body ache,Flu,5,General Physician,High
+shortness of breath,COVID-19,4,Pulmonologist,High
+sore throat,Cold,3,ENT Specialist,Medium
+cough,Flu,4,General Physician,High
+cough,Cold,1,ENT Specialist,Low
+fatigue,Food Poisoning,4,Gastroenterologist,High
+body ache,Flu,2,General Physician,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+fatigue,Flu,1,General Physician,Low
+cough,COVID-19,5,Pulmonologist,High
+body ache,Flu,1,General Physician,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+runny nose,Cold,2,ENT Specialist,Low
+runny nose,Cold,5,ENT Specialist,High
+headache,Migraine,1,Neurologist,Low
+vomiting,Food Poisoning,5,Gastroenterologist,High
+cough,Flu,1,General Physician,Low
+headache,Migraine,2,Neurologist,Low
+cough,Flu,5,General Physician,High
+cough,Flu,4,General Physician,High
+headache,Migraine,5,Neurologist,High
+sore throat,Cold,5,ENT Specialist,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+cough,Cold,4,ENT Specialist,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+dizziness,Migraine,5,Neurologist,High
+fever,Flu,4,General Physician,High
+shortness of breath,COVID-19,1,Pulmonologist,Low
+cough,Flu,2,General Physician,Low
+sore throat,Cold,4,ENT Specialist,High
+fatigue,Flu,4,General Physician,High
+nausea,Food Poisoning,4,Gastroenterologist,High
+fever,Flu,3,General Physician,Medium
+fever,COVID-19,2,Pulmonologist,Low
+nausea,Food Poisoning,5,Gastroenterologist,High
+headache,Migraine,5,Neurologist,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+sore throat,Cold,4,ENT Specialist,High
+body ache,Flu,3,General Physician,Medium
+fever,COVID-19,4,Pulmonologist,High
+nausea,Migraine,2,Neurologist,Low
+nausea,Migraine,4,Neurologist,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+shortness of breath,COVID-19,2,Pulmonologist,Low
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+cough,Flu,2,General Physician,Low
+body ache,Flu,1,General Physician,Low
+dizziness,Migraine,5,Neurologist,High
+cough,Cold,2,ENT Specialist,Low
+dizziness,Migraine,1,Neurologist,Low
+nausea,Migraine,5,Neurologist,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+runny nose,Cold,5,ENT Specialist,High
+runny nose,Cold,5,ENT Specialist,High
+dizziness,Migraine,1,Neurologist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+sore throat,Cold,3,ENT Specialist,Medium
+dizziness,Migraine,2,Neurologist,Low
+cough,Flu,2,General Physician,Low
+cough,COVID-19,2,Pulmonologist,Low
+runny nose,Cold,2,ENT Specialist,Low
+sore throat,Cold,4,ENT Specialist,High
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+cough,COVID-19,5,Pulmonologist,High
+cough,Flu,3,General Physician,Medium
+cough,COVID-19,5,Pulmonologist,High
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+shortness of breath,COVID-19,1,Pulmonologist,Low
+nausea,Migraine,2,Neurologist,Low
+nausea,Food Poisoning,2,Gastroenterologist,Low
+nausea,Migraine,2,Neurologist,Low
+cough,COVID-19,2,Pulmonologist,Low
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+fatigue,Flu,1,General Physician,Low
+headache,Migraine,3,Neurologist,Medium
+nausea,Migraine,4,Neurologist,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fever,Flu,5,General Physician,High
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+fever,Flu,5,General Physician,High
+shortness of breath,COVID-19,1,Pulmonologist,Low
+fever,Flu,2,General Physician,Low
+dizziness,Migraine,5,Neurologist,High
+runny nose,Cold,1,ENT Specialist,Low
+headache,Migraine,1,Neurologist,Low
+dizziness,Migraine,5,Neurologist,High
+sore throat,Cold,3,ENT Specialist,Medium
+cough,Cold,2,ENT Specialist,Low
+cough,Flu,3,General Physician,Medium
+dizziness,Migraine,2,Neurologist,Low
+cough,Flu,1,General Physician,Low
+fatigue,Flu,3,General Physician,Medium
+fever,COVID-19,1,Pulmonologist,Low
+cough,COVID-19,3,Pulmonologist,Medium
+vomiting,Food Poisoning,4,Gastroenterologist,High
+body ache,Flu,2,General Physician,Low
+cough,COVID-19,3,Pulmonologist,Medium
+nausea,Food Poisoning,5,Gastroenterologist,High
+cough,Cold,4,ENT Specialist,High
+dizziness,Migraine,1,Neurologist,Low
+cough,Cold,4,ENT Specialist,High
+nausea,Food Poisoning,4,Gastroenterologist,High
+fever,Flu,1,General Physician,Low
+cough,COVID-19,2,Pulmonologist,Low
+shortness of breath,COVID-19,4,Pulmonologist,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+cough,Flu,1,General Physician,Low
+nausea,Food Poisoning,2,Gastroenterologist,Low
+sore throat,Cold,3,ENT Specialist,Medium
+nausea,Migraine,4,Neurologist,High
+body ache,Flu,5,General Physician,High
+vomiting,Food Poisoning,5,Gastroenterologist,High
+shortness of breath,COVID-19,4,Pulmonologist,High
+dizziness,Migraine,5,Neurologist,High
+headache,Migraine,4,Neurologist,High
+nausea,Migraine,5,Neurologist,High
+nausea,Migraine,2,Neurologist,Low
+sore throat,Cold,5,ENT Specialist,High
+cough,Flu,5,General Physician,High
+sore throat,Cold,1,ENT Specialist,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fever,Flu,3,General Physician,Medium
+sore throat,Cold,1,ENT Specialist,Low
+body ache,Flu,2,General Physician,Low
+fatigue,Flu,1,General Physician,Low
+cough,Cold,4,ENT Specialist,High
+cough,COVID-19,2,Pulmonologist,Low
+runny nose,Cold,1,ENT Specialist,Low
+cough,Flu,2,General Physician,Low
+fever,COVID-19,2,Pulmonologist,Low
+cough,Cold,1,ENT Specialist,Low
+fever,COVID-19,1,Pulmonologist,Low
+dizziness,Migraine,4,Neurologist,High
+sore throat,Cold,2,ENT Specialist,Low
+cough,Flu,2,General Physician,Low
+fatigue,Flu,5,General Physician,High
+cough,Flu,1,General Physician,Low
+body ache,Flu,1,General Physician,Low
+dizziness,Migraine,4,Neurologist,High
+cough,Cold,3,ENT Specialist,Medium
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+fatigue,Food Poisoning,5,Gastroenterologist,High
+cough,Cold,4,ENT Specialist,High
+shortness of breath,COVID-19,2,Pulmonologist,Low
+sore throat,Cold,5,ENT Specialist,High
+fever,COVID-19,2,Pulmonologist,Low
+sore throat,Cold,2,ENT Specialist,Low
+dizziness,Migraine,1,Neurologist,Low
+dizziness,Migraine,2,Neurologist,Low
+sore throat,Cold,5,ENT Specialist,High
+dizziness,Migraine,2,Neurologist,Low
+nausea,Food Poisoning,4,Gastroenterologist,High
+fatigue,Food Poisoning,5,Gastroenterologist,High
+body ache,Flu,5,General Physician,High
+shortness of breath,COVID-19,5,Pulmonologist,High
+nausea,Migraine,5,Neurologist,High
+cough,COVID-19,3,Pulmonologist,Medium
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fever,Flu,3,General Physician,Medium
+cough,Cold,5,ENT Specialist,High
+fever,COVID-19,2,Pulmonologist,Low
+cough,Cold,1,ENT Specialist,Low
+cough,Flu,5,General Physician,High
+fever,Flu,2,General Physician,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+cough,Flu,4,General Physician,High
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+sore throat,Cold,1,ENT Specialist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+cough,Flu,3,General Physician,Medium
+fatigue,Food Poisoning,5,Gastroenterologist,High
+fatigue,Flu,2,General Physician,Low
+body ache,Flu,1,General Physician,Low
+cough,Cold,3,ENT Specialist,Medium
+headache,Migraine,5,Neurologist,High
+sore throat,Cold,5,ENT Specialist,High
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+dizziness,Migraine,1,Neurologist,Low
+headache,Migraine,3,Neurologist,Medium
+cough,Flu,5,General Physician,High
+cough,Flu,1,General Physician,Low
+fever,Flu,1,General Physician,Low
+headache,Migraine,1,Neurologist,Low
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+sore throat,Cold,3,ENT Specialist,Medium
+dizziness,Migraine,5,Neurologist,High
+cough,COVID-19,1,Pulmonologist,Low
+body ache,Flu,5,General Physician,High
+fever,COVID-19,2,Pulmonologist,Low
+runny nose,Cold,1,ENT Specialist,Low
+shortness of breath,COVID-19,4,Pulmonologist,High
+runny nose,Cold,3,ENT Specialist,Medium
+cough,Cold,1,ENT Specialist,Low
+headache,Migraine,5,Neurologist,High
+sore throat,Cold,4,ENT Specialist,High
+runny nose,Cold,2,ENT Specialist,Low
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+sore throat,Cold,4,ENT Specialist,High
+fatigue,Flu,2,General Physician,Low
+fever,COVID-19,2,Pulmonologist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+nausea,Food Poisoning,5,Gastroenterologist,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+fatigue,Flu,5,General Physician,High
+fever,Flu,1,General Physician,Low
+fatigue,Food Poisoning,5,Gastroenterologist,High
+fatigue,Food Poisoning,4,Gastroenterologist,High
+nausea,Migraine,4,Neurologist,High
+cough,Cold,4,ENT Specialist,High
+runny nose,Cold,2,ENT Specialist,Low
+fever,COVID-19,1,Pulmonologist,Low
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+shortness of breath,COVID-19,2,Pulmonologist,Low
+nausea,Food Poisoning,5,Gastroenterologist,High
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+dizziness,Migraine,5,Neurologist,High
+fever,COVID-19,4,Pulmonologist,High
+dizziness,Migraine,2,Neurologist,Low
+vomiting,Food Poisoning,5,Gastroenterologist,High
+cough,COVID-19,4,Pulmonologist,High
+sore throat,Cold,2,ENT Specialist,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+nausea,Migraine,2,Neurologist,Low
+dizziness,Migraine,4,Neurologist,High
+shortness of breath,COVID-19,5,Pulmonologist,High
+fever,Flu,3,General Physician,Medium
+runny nose,Cold,2,ENT Specialist,Low
+headache,Migraine,5,Neurologist,High
+cough,Flu,1,General Physician,Low
+fatigue,Flu,5,General Physician,High
+cough,Cold,1,ENT Specialist,Low
+nausea,Migraine,5,Neurologist,High
+fatigue,Food Poisoning,4,Gastroenterologist,High
+cough,Cold,2,ENT Specialist,Low
+headache,Migraine,1,Neurologist,Low
+nausea,Food Poisoning,5,Gastroenterologist,High
+fatigue,Flu,4,General Physician,High
+body ache,Flu,2,General Physician,Low
+headache,Migraine,1,Neurologist,Low
+fever,COVID-19,5,Pulmonologist,High
+body ache,Flu,1,General Physician,Low
+sore throat,Cold,2,ENT Specialist,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fever,COVID-19,4,Pulmonologist,High
+fever,Flu,3,General Physician,Medium
+fever,COVID-19,3,Pulmonologist,Medium
+nausea,Food Poisoning,5,Gastroenterologist,High
+cough,Cold,4,ENT Specialist,High
+runny nose,Cold,5,ENT Specialist,High
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+dizziness,Migraine,5,Neurologist,High
+sore throat,Cold,1,ENT Specialist,Low
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+fatigue,Flu,1,General Physician,Low
+nausea,Migraine,4,Neurologist,High
+fatigue,Flu,5,General Physician,High
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+headache,Migraine,4,Neurologist,High
+cough,Cold,1,ENT Specialist,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+nausea,Food Poisoning,1,Gastroenterologist,Low
+runny nose,Cold,2,ENT Specialist,Low
+cough,Cold,2,ENT Specialist,Low
+fatigue,Flu,2,General Physician,Low
+fever,Flu,3,General Physician,Medium
+cough,Cold,5,ENT Specialist,High
+cough,Cold,1,ENT Specialist,Low
+shortness of breath,COVID-19,1,Pulmonologist,Low
+runny nose,Cold,4,ENT Specialist,High
+nausea,Migraine,1,Neurologist,Low
+sore throat,Cold,4,ENT Specialist,High
+cough,COVID-19,4,Pulmonologist,High
+cough,Flu,2,General Physician,Low
+runny nose,Cold,4,ENT Specialist,High
+runny nose,Cold,2,ENT Specialist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+headache,Migraine,3,Neurologist,Medium
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+headache,Migraine,4,Neurologist,High
+dizziness,Migraine,3,Neurologist,Medium
+fatigue,Flu,5,General Physician,High
+headache,Migraine,3,Neurologist,Medium
+nausea,Food Poisoning,1,Gastroenterologist,Low
+body ache,Flu,1,General Physician,Low
+cough,Cold,3,ENT Specialist,Medium
+fatigue,Flu,3,General Physician,Medium
+cough,Cold,4,ENT Specialist,High
+fatigue,Flu,1,General Physician,Low
+nausea,Migraine,2,Neurologist,Low
+headache,Migraine,3,Neurologist,Medium
+cough,COVID-19,5,Pulmonologist,High
+cough,COVID-19,3,Pulmonologist,Medium
+fever,Flu,5,General Physician,High
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+body ache,Flu,1,General Physician,Low
+cough,COVID-19,4,Pulmonologist,High
+cough,COVID-19,5,Pulmonologist,High
+sore throat,Cold,1,ENT Specialist,Low
+cough,Cold,3,ENT Specialist,Medium
+runny nose,Cold,2,ENT Specialist,Low
+cough,Flu,4,General Physician,High
+nausea,Migraine,2,Neurologist,Low
+cough,Flu,2,General Physician,Low
+sore throat,Cold,1,ENT Specialist,Low
+runny nose,Cold,5,ENT Specialist,High
+runny nose,Cold,4,ENT Specialist,High
+nausea,Migraine,2,Neurologist,Low
+nausea,Migraine,1,Neurologist,Low
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+fever,Flu,4,General Physician,High
+cough,Cold,2,ENT Specialist,Low
+cough,Cold,4,ENT Specialist,High
+nausea,Migraine,3,Neurologist,Medium
+sore throat,Cold,2,ENT Specialist,Low
+nausea,Migraine,2,Neurologist,Low
+fatigue,Flu,1,General Physician,Low
+body ache,Flu,4,General Physician,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+dizziness,Migraine,3,Neurologist,Medium
+sore throat,Cold,4,ENT Specialist,High
+fatigue,Food Poisoning,5,Gastroenterologist,High
+nausea,Food Poisoning,2,Gastroenterologist,Low
+fatigue,Food Poisoning,5,Gastroenterologist,High
+nausea,Migraine,4,Neurologist,High
+cough,Flu,1,General Physician,Low
+sore throat,Cold,2,ENT Specialist,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+fever,Flu,1,General Physician,Low
+dizziness,Migraine,1,Neurologist,Low
+cough,COVID-19,1,Pulmonologist,Low
+sore throat,Cold,4,ENT Specialist,High
+body ache,Flu,3,General Physician,Medium
+body ache,Flu,1,General Physician,Low
+dizziness,Migraine,1,Neurologist,Low
+cough,Cold,2,ENT Specialist,Low
+cough,Cold,4,ENT Specialist,High
+runny nose,Cold,3,ENT Specialist,Medium
+fever,COVID-19,5,Pulmonologist,High
+cough,Flu,5,General Physician,High
+fatigue,Flu,3,General Physician,Medium
+fever,Flu,4,General Physician,High
+headache,Migraine,1,Neurologist,Low
+headache,Migraine,1,Neurologist,Low
+cough,COVID-19,4,Pulmonologist,High
+nausea,Migraine,5,Neurologist,High
+fatigue,Flu,5,General Physician,High
+cough,Flu,5,General Physician,High
+nausea,Migraine,3,Neurologist,Medium
+dizziness,Migraine,4,Neurologist,High
+runny nose,Cold,2,ENT Specialist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+body ache,Flu,1,General Physician,Low
+shortness of breath,COVID-19,5,Pulmonologist,High
+cough,Cold,2,ENT Specialist,Low
+cough,Flu,5,General Physician,High
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+runny nose,Cold,2,ENT Specialist,Low
+cough,COVID-19,3,Pulmonologist,Medium
+cough,Cold,1,ENT Specialist,Low
+nausea,Migraine,3,Neurologist,Medium
+fatigue,Flu,3,General Physician,Medium
+dizziness,Migraine,4,Neurologist,High
+nausea,Food Poisoning,2,Gastroenterologist,Low
+body ache,Flu,4,General Physician,High
+sore throat,Cold,3,ENT Specialist,Medium
+vomiting,Food Poisoning,5,Gastroenterologist,High
+runny nose,Cold,4,ENT Specialist,High
+cough,Cold,3,ENT Specialist,Medium
+vomiting,Food Poisoning,5,Gastroenterologist,High
+nausea,Migraine,5,Neurologist,High
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+cough,Cold,2,ENT Specialist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+dizziness,Migraine,5,Neurologist,High
+vomiting,Food Poisoning,4,Gastroenterologist,High
+nausea,Migraine,2,Neurologist,Low
+fatigue,Flu,4,General Physician,High
+runny nose,Cold,1,ENT Specialist,Low
+cough,Cold,2,ENT Specialist,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+dizziness,Migraine,2,Neurologist,Low
+sore throat,Cold,1,ENT Specialist,Low
+dizziness,Migraine,5,Neurologist,High
+cough,COVID-19,3,Pulmonologist,Medium
+shortness of breath,COVID-19,1,Pulmonologist,Low
+body ache,Flu,3,General Physician,Medium
+cough,Cold,3,ENT Specialist,Medium
+dizziness,Migraine,4,Neurologist,High
+headache,Migraine,1,Neurologist,Low
+cough,COVID-19,5,Pulmonologist,High
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+nausea,Migraine,3,Neurologist,Medium
+fever,Flu,3,General Physician,Medium
+headache,Migraine,1,Neurologist,Low
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+fever,COVID-19,5,Pulmonologist,High
+body ache,Flu,4,General Physician,High
+cough,Flu,2,General Physician,Low
+shortness of breath,COVID-19,5,Pulmonologist,High
+fever,Flu,1,General Physician,Low
+dizziness,Migraine,5,Neurologist,High
+cough,COVID-19,4,Pulmonologist,High
+shortness of breath,COVID-19,5,Pulmonologist,High
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+fatigue,Flu,1,General Physician,Low
+vomiting,Food Poisoning,4,Gastroenterologist,High
+nausea,Food Poisoning,4,Gastroenterologist,High
+fever,COVID-19,2,Pulmonologist,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+fatigue,Food Poisoning,5,Gastroenterologist,High
+vomiting,Food Poisoning,4,Gastroenterologist,High
+sore throat,Cold,2,ENT Specialist,Low
+fatigue,Food Poisoning,5,Gastroenterologist,High
+headache,Migraine,2,Neurologist,Low
+cough,Flu,1,General Physician,Low
+fever,Flu,4,General Physician,High
+dizziness,Migraine,3,Neurologist,Medium
+cough,Flu,3,General Physician,Medium
+runny nose,Cold,5,ENT Specialist,High
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+fever,Flu,4,General Physician,High
+runny nose,Cold,5,ENT Specialist,High
+cough,COVID-19,1,Pulmonologist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+fatigue,Flu,4,General Physician,High
+cough,Flu,5,General Physician,High
+sore throat,Cold,4,ENT Specialist,High
+fever,COVID-19,1,Pulmonologist,Low
+nausea,Migraine,1,Neurologist,Low
+headache,Migraine,2,Neurologist,Low
+fatigue,Food Poisoning,4,Gastroenterologist,High
+cough,Flu,5,General Physician,High
+cough,Flu,1,General Physician,Low
+sore throat,Cold,5,ENT Specialist,High
+fatigue,Flu,4,General Physician,High
+fever,COVID-19,5,Pulmonologist,High
+nausea,Food Poisoning,5,Gastroenterologist,High
+cough,COVID-19,2,Pulmonologist,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+runny nose,Cold,1,ENT Specialist,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+fatigue,Flu,3,General Physician,Medium
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+cough,Flu,5,General Physician,High
+vomiting,Food Poisoning,5,Gastroenterologist,High
+cough,COVID-19,3,Pulmonologist,Medium
+shortness of breath,COVID-19,4,Pulmonologist,High
+fever,COVID-19,4,Pulmonologist,High
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+fatigue,Food Poisoning,4,Gastroenterologist,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+fever,Flu,5,General Physician,High
+sore throat,Cold,1,ENT Specialist,Low
+cough,COVID-19,1,Pulmonologist,Low
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+cough,Cold,2,ENT Specialist,Low
+body ache,Flu,5,General Physician,High
+runny nose,Cold,2,ENT Specialist,Low
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+nausea,Migraine,1,Neurologist,Low
+body ache,Flu,1,General Physician,Low
+fatigue,Food Poisoning,2,Gastroenterologist,Low
+cough,Cold,4,ENT Specialist,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+sore throat,Cold,4,ENT Specialist,High
+cough,Flu,2,General Physician,Low
+shortness of breath,COVID-19,4,Pulmonologist,High
+fatigue,Flu,5,General Physician,High
+vomiting,Food Poisoning,2,Gastroenterologist,Low
+headache,Migraine,4,Neurologist,High
+cough,Cold,2,ENT Specialist,Low
+body ache,Flu,3,General Physician,Medium
+cough,COVID-19,3,Pulmonologist,Medium
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+cough,COVID-19,5,Pulmonologist,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fever,Flu,4,General Physician,High
+cough,Flu,1,General Physician,Low
+cough,Flu,5,General Physician,High
+nausea,Migraine,1,Neurologist,Low
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+nausea,Food Poisoning,3,Gastroenterologist,Medium
+nausea,Migraine,4,Neurologist,High
+fever,Flu,4,General Physician,High
+cough,Cold,3,ENT Specialist,Medium
+fever,COVID-19,3,Pulmonologist,Medium
+cough,COVID-19,5,Pulmonologist,High
+fever,COVID-19,1,Pulmonologist,Low
+headache,Migraine,2,Neurologist,Low
+cough,Cold,4,ENT Specialist,High
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+runny nose,Cold,3,ENT Specialist,Medium
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+cough,Cold,3,ENT Specialist,Medium
+runny nose,Cold,3,ENT Specialist,Medium
+body ache,Flu,4,General Physician,High
+cough,Flu,5,General Physician,High
+fatigue,Flu,5,General Physician,High
+cough,Cold,2,ENT Specialist,Low
+dizziness,Migraine,2,Neurologist,Low
+shortness of breath,COVID-19,5,Pulmonologist,High
+fatigue,Food Poisoning,4,Gastroenterologist,High
+nausea,Food Poisoning,1,Gastroenterologist,Low
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
+fatigue,Flu,1,General Physician,Low
+sore throat,Cold,1,ENT Specialist,Low
+sore throat,Cold,5,ENT Specialist,High
+fever,Flu,3,General Physician,Medium
+fever,COVID-19,5,Pulmonologist,High
+cough,COVID-19,3,Pulmonologist,Medium
+cough,COVID-19,3,Pulmonologist,Medium
+headache,Migraine,3,Neurologist,Medium
+nausea,Migraine,2,Neurologist,Low
+dizziness,Migraine,4,Neurologist,High
+dizziness,Migraine,1,Neurologist,Low
+runny nose,Cold,5,ENT Specialist,High
+fever,Flu,1,General Physician,Low
+fatigue,Flu,5,General Physician,High
+sore throat,Cold,5,ENT Specialist,High
+fever,COVID-19,5,Pulmonologist,High
+dizziness,Migraine,2,Neurologist,Low
+nausea,Migraine,5,Neurologist,High
+shortness of breath,COVID-19,5,Pulmonologist,High
+runny nose,Cold,1,ENT Specialist,Low
+nausea,Migraine,2,Neurologist,Low
+runny nose,Cold,2,ENT Specialist,Low
+fatigue,Flu,2,General Physician,Low
+vomiting,Food Poisoning,1,Gastroenterologist,Low
+body ache,Flu,3,General Physician,Medium
+dizziness,Migraine,2,Neurologist,Low
+dizziness,Migraine,3,Neurologist,Medium
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+shortness of breath,COVID-19,2,Pulmonologist,Low
+cough,COVID-19,4,Pulmonologist,High
+sore throat,Cold,1,ENT Specialist,Low
+vomiting,Food Poisoning,3,Gastroenterologist,Medium
+nausea,Migraine,5,Neurologist,High
+vomiting,Food Poisoning,5,Gastroenterologist,High
+shortness of breath,COVID-19,3,Pulmonologist,Medium
+nausea,Migraine,1,Neurologist,Low
+dizziness,Migraine,2,Neurologist,Low
+shortness of breath,COVID-19,5,Pulmonologist,High
+fatigue,Food Poisoning,4,Gastroenterologist,High
+fever,COVID-19,1,Pulmonologist,Low
+dizziness,Migraine,5,Neurologist,High
+nausea,Migraine,5,Neurologist,High
+fever,Flu,5,General Physician,High
+fatigue,Food Poisoning,1,Gastroenterologist,Low
+cough,Cold,3,ENT Specialist,Medium
+headache,Migraine,2,Neurologist,Low
+cough,Cold,5,ENT Specialist,High
+cough,Flu,4,General Physician,High
+fatigue,Flu,5,General Physician,High
+fatigue,Flu,4,General Physician,High
+sore throat,Cold,2,ENT Specialist,Low
+cough,Cold,3,ENT Specialist,Medium
+cough,COVID-19,4,Pulmonologist,High
+sore throat,Cold,3,ENT Specialist,Medium
+headache,Migraine,3,Neurologist,Medium
+cough,COVID-19,4,Pulmonologist,High
+runny nose,Cold,1,ENT Specialist,Low
+cough,Cold,5,ENT Specialist,High
+nausea,Migraine,1,Neurologist,Low
+runny nose,Cold,2,ENT Specialist,Low
+fatigue,Flu,5,General Physician,High
+fatigue,Food Poisoning,3,Gastroenterologist,Medium
